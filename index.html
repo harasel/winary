@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tenuta Valdarno</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 1. HERO -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <header style="
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.4)),
+      url('img/hero.png') center / cover no-repeat;
+  " class="hero-section" >
+    <nav class="navbar navbar-expand-lg container-fluid px-4 px-md-5">
+      <a class="navbar-brand" href="#">Tenuta Valdarno</a>
+
+      <button class="navbar-toggler text-white custom-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#heritage" data-t="nav_eredita">Eredità</a></li>
+          <li class="nav-item"><a class="nav-link" href="#collection" data-t="nav_vini">Vini</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gesto" data-t="nav_vigna">La Vigna</a></li>
+          <li class="nav-item"><a class="nav-link" href="#visit" data-t="nav_contatti">Contatti</a></li>
+        </ul>
+
+        <!-- Language switcher visible inside collapsed menu on mobile -->
+        <div class="lang-switch-mobile d-lg-none">
+          <span data-lang="it" class="active">IT</span>
+          <span class="lang-divider">/</span>
+          <span data-lang="en" class="lang-inactive">EN</span>
+        </div>
+      </div>
+
+      <!-- Desktop lang switcher -->
+      <div class="d-none d-lg-flex lang-switch text-white">
+        <span data-lang="it" class="active">IT</span>
+        <span class="lang-divider">&nbsp;/&nbsp;</span>
+        <span data-lang="en" class="lang-inactive">EN</span>
+      </div>
+    </nav>
+
+    <div class="container-fluid px-4 px-md-5 hero-content">
+      <div class="row">
+        <div class="col-12">
+          <div class="overline-text" data-t="hero_overline">DAL MDCCCLXXXVII · TOSCANA</div>
+          <h1 class="main-headline" data-t="hero_headline">Il tempo, <i>paziente</i>,<br>custodisce ogni<br>vendemmia.</h1>
+          <p class="subtext" data-t="hero_subtext">
+            Quattro generazioni, una sola collina. Una tenuta intatta dove ogni bottiglia nasce dalla mano dell'uomo e dalla carità della terra.
+          </p>
+        </div>
+      </div>
+    </div>
+    <a href="#heritage" class="discover-btn" data-t="hero_btn">Scopri I Vini</a>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 2. HERITAGE -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section class="heritage-section" id="heritage">
+    <div class="container-fluid px-4 px-md-5">
+      <div class="row gx-lg-5 align-items-center">
+        <div class="col-lg-5 col-xl-4 offset-xl-1 d-flex flex-column justify-content-center text-column mb-5 mb-lg-0 fade-up">
+          <div class="overline-text-dark mb-4" data-t="heritage_overline">— CAPITOLO I — L'EREDITÀ</div>
+          <h2 class="section-headline mb-5" data-t="heritage_headline">
+            Una famiglia,<br><i>una collina</i>,<br>quattro<br>generazioni.
+          </h2>
+          <div class="body-text mb-5">
+            <p data-t="heritage_p1">Fu Anselmo, nel 1887, a piantare le prime barbatelle su questa collina silenziosa. Da allora ogni stagione è stata vegliata con la stessa cura, la stessa lentezza, la stessa devozione.</p>
+            <p data-t="heritage_p2">Non abbiamo mai ampliato la vigna. Abbiamo soltanto imparato ad ascoltarla meglio — pianta dopo pianta, anno dopo anno.</p>
+          </div>
+          <blockquote class="custom-quote">
+            <p class="quote-text" data-t="heritage_quote">«La terra non si possiede. Si custodisce.»</p>
+            <footer class="quote-author" data-t="heritage_quote_author">— ANSELMO VALDARNO, 1901</footer>
+          </blockquote>
+        </div>
+        <div class="col-lg-7 col-xl-6 offset-xl-1 image-column fade-up delay-1">
+          <div class="image-container">
+            <img src="img/heritage.png" alt="La Famiglia Valdarno" class="img-fluid w-100 object-fit-cover">
+          </div>
+          <div class="image-caption mt-3" data-t="heritage_caption">LA FAMIGLIA VALDARNO, CANTINA STORICA · 1982</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 3. RARITY -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section class="rarity-section text-center" id="rarity">
+    <div class="container px-4">
+      <div class="overline-center mb-4 fade-up" data-t="rarity_overline">CAPITOLO II — RARITÀ</div>
+      <h2 class="rarity-headline mb-5 fade-up delay-1" data-t="rarity_headline">
+        <i>Soltanto</i> tremiladuecento<br>bottiglie all'anno.
+      </h2>
+      <div class="row justify-content-center stats-row mb-5">
+        <div class="col-6 col-md-3 stat-item fade-up delay-2">
+          <div class="stat-number">3.200</div>
+          <div class="stat-label" data-t="rarity_label1">BOTTIGLIE VENDEMMIA</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item fade-up delay-3">
+          <div class="stat-number">14</div>
+          <div class="stat-label" data-t="rarity_label2">ETTARI COLTIVATI</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item fade-up delay-4">
+          <div class="stat-number">IV</div>
+          <div class="stat-label" data-t="rarity_label3">GENERAZIONI</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item fade-up delay-5">
+          <div class="stat-number">138</div>
+          <div class="stat-label" data-t="rarity_label4">ANNI DI CUSTODIA</div>
+        </div>
+      </div>
+      <div class="row justify-content-center fade-up delay-6">
+        <div class="col-12 col-md-10 col-lg-7">
+          <p class="bottom-description" data-t="rarity_desc">
+            Ogni bottiglia è numerata a mano, sigillata in cera e affidata a chi saprà aspettare. Una produzione che non cerca di crescere — cerca soltanto di rimanere fedele a sé stessa.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 4. IL GESTO -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section class="gesto-section" id="gesto">
+    <div class="container-fluid p-0">
+      <div class="row g-0 align-items-stretch">
+        <div class="col-lg-6 fade-up">
+          <div class="gesto-image-wrapper h-100">
+            <img src="img/gesto.png" alt="Raccolta manuale dell'uva" class="gesto-image w-100 h-100 object-fit-cover">
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex align-items-center justify-content-center p-4 p-md-5 p-lg-6">
+          <div class="gesto-text-content fade-up delay-1">
+            <div class="overline-text-dark mb-4" data-t="gesto_overline">— CAPITOLO III — IL GESTO</div>
+            <h2 class="section-headline mb-4" data-t="gesto_headline">La mano,<br>prima della<br><i>macchina</i>.</h2>
+            <div class="body-text mb-5">
+              <p data-t="gesto_body">La vendemmia avviene ancora all'alba, grappolo per grappolo, come insegnava il nonno. Nessuna fretta. Nessuna scorciatoia. Solo il ritmo antico del lavoro fatto bene.</p>
+            </div>
+            <div class="process-list">
+              <div class="process-item d-flex mb-4">
+                <div class="process-num me-4">I</div>
+                <div>
+                  <div class="process-title mb-1" data-t="gesto_step1_title">Raccolta manuale</div>
+                  <div class="process-desc" data-t="gesto_step1_desc">Selezione grappolo per grappolo all'alba.</div>
+                </div>
+              </div>
+              <div class="process-item d-flex mb-4">
+                <div class="process-num me-4">II</div>
+                <div>
+                  <div class="process-title mb-1" data-t="gesto_step2_title">Vinificazione lenta</div>
+                  <div class="process-desc" data-t="gesto_step2_desc">Fermentazione spontanea con lieviti indigeni.</div>
+                </div>
+              </div>
+              <div class="process-item d-flex">
+                <div class="process-num me-4">III</div>
+                <div>
+                  <div class="process-title mb-1" data-t="gesto_step3_title">Affinamento in rovere</div>
+                  <div class="process-desc" data-t="gesto_step3_desc">Trentasei mesi nelle nostre botti storiche.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 5. IMAGE QUOTE -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section class="image-quote-section">
+    <div class="container-fluid px-6 px-md-6">
+      <div class="image-wrapper fade-up">
+        <img src="img/quote.png" alt="Botti di rovere in cantina" class="img-fluid w-100 cellar-image">
+        <div class="quote-overlay" data-t="cellar_quote">«Il vino non si fa. Si attende.»</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 6. LA COLLEZIONE -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section class="collection-section" id="collection">
+    <div class="container-fluid px-4 px-md-5">
+      <div class="row mb-5 pb-lg-4">
+        <div class="col-12 mb-4">
+          <div class="overline-text-dark fade-up" data-t="collection_overline">— CAPITOLO IV — LA COLLEZIONE</div>
+        </div>
+        <div class="col-lg-7 fade-up delay-1">
+          <h2 class="section-headline" data-t="collection_headline">Tre vini.<br><i>Una sola</i> filosofia.</h2>
+        </div>
+        <div class="col-lg-4 offset-lg-1 d-flex align-items-center mt-4 mt-lg-0 fade-up delay-2">
+          <p class="body-text-light" data-t="collection_body">
+            Una collezione essenziale, pensata per chi cerca verità più che varietà. Disponibili soltanto su prenotazione.
+          </p>
+        </div>
+      </div>
+      <div class="row g-4 g-lg-5 mt-4">
+        <!-- Product 1 -->
+        <div class="col-md-4 product-item fade-up delay-1">
+          <div class="product-image-wrapper mb-4">
+            <img src="img/Anselmo.png">
+          </div>
+          <div class="product-meta d-flex justify-content-between mb-2">
+            <span data-t="prod1_meta">RISERVA 2017</span><span>N°01</span>
+          </div>
+          <h3 class="product-title mb-1" data-t="prod1_title">Anselmo</h3>
+          <div class="product-subtitle mb-4" data-t="prod1_sub">SANGIOVESE IN PUREZZA</div>
+          <hr class="product-divider">
+          <p class="product-desc" data-t="prod1_desc">AFFINATO 36 MESI IN ROVERE FRANCESE.</p>
+        </div>
+        <!-- Product 2 -->
+        <div class="col-md-4 product-item mt-md-5 pt-md-5 fade-up delay-2">
+          <div class="product-image-wrapper mb-4">
+            <img src="img/Margherita.png" alt="Margherita Wine" class="img-fluid w-100 object-fit-cover">
+          </div>
+          <div class="product-meta d-flex justify-content-between mb-2">
+            <span data-t="prod2_meta">ANNATA 2020</span><span>N°02</span>
+          </div>
+          <h3 class="product-title mb-1" data-t="prod2_title">Margherita</h3>
+          <div class="product-subtitle mb-4" data-t="prod2_sub">VERMENTINO DI COLLINA</div>
+          <hr class="product-divider">
+          <p class="product-desc" data-t="prod2_desc">VINIFICATO IN ANFORE DI TERRACOTTA.</p>
+        </div>
+        <!-- Product 3 -->
+        <div class="col-md-4 product-item fade-up delay-3">
+          <div class="product-image-wrapper mb-4">
+            <img src="img/Notturno.png" alt="Notturno Wine" class="img-fluid w-100 object-fit-cover">
+          </div>
+          <div class="product-meta d-flex justify-content-between mb-2">
+            <span data-t="prod3_meta">EDIZIONE LIMITATA MMXXII</span><span>N°03</span>
+          </div>
+          <h3 class="product-title mb-1" data-t="prod3_title">Notturno</h3>
+          <div class="product-subtitle mb-4" data-t="prod3_sub">CUVÉE DELLA CASA</div>
+          <hr class="product-divider">
+          <p class="product-desc" data-t="prod3_desc">SOLTANTO 400 BOTTIGLIE NUMERATE.</p>
+        </div>
+      </div>
+      <div class="row mt-5 pt-5 fade-up delay-4">
+        <div class="col-12 text-center">
+          <a href="#visit" class="cta-link" data-t="cta">RICHIEDI LA COLLEZIONE</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 7. VISIT -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section style="
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.4)),
+      url('img/Visit.png') center / cover no-repeat;
+  " class="visit-section" id="visit">
+    <div class="container px-4 text-center position-relative z-1">
+      <div class="fade-up">
+        <h2 class="visit-headline mb-4" data-t="visit_headline">Visitate la<br><i>tenuta</i>.</h2>
+      </div>
+      <div class="row justify-content-center mb-5 fade-up delay-1">
+        <div class="col-12 col-md-8 col-lg-6">
+          <p class="visit-subtext" data-t="visit_body">
+            Apriamo le porte di casa a un numero ristretto di ospiti ogni stagione. Una giornata tra le vigne, la cantina e la nostra tavola.
+          </p>
+        </div>
+      </div>
+      <div class="fade-up delay-2">
+        <a href="mailto:ospiti@tenutavaldarno.it" class="visit-contact">ospiti@tenutavaldarno.it</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 8. FOOTER -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container-fluid px-4 px-md-5">
+      <div class="row pt-5 pt-lg-6 pb-4 pb-lg-5 fade-up">
+        <div class="col-lg-5 col-xl-4 mb-5 mb-lg-0">
+          <div class="footer-brand mb-3">Tenuta Valdarno</div>
+          <p class="footer-text pe-lg-5" data-t="footer_tagline">
+            VINI DI FAMIGLIA CUSTODITI TRA LE COLLINE<br>DELLA TOSCANA SIN DAL 1887.
+          </p>
+        </div>
+        <div class="col-md-6 col-lg-3 col-xl-4 mb-4 mb-md-0">
+          <div class="footer-heading mb-4" data-t="footer_col_tenuta">TENUTA</div>
+          <p class="footer-text" data-t="footer_address">
+            LOCALITÀ VALDARNO 7<br>53024 MONTALCINO (SI)<br>ITALIA
+          </p>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-4">
+          <div class="footer-heading mb-4" data-t="footer_col_contatti">CONTATTI</div>
+          <p class="footer-text mb-2"><a href="tel:+390577000000" class="footer-link">+39 0577 000 000</a></p>
+          <p class="footer-text"><a href="mailto:ospiti@tenutavaldarno.it" class="footer-link">OSPITI@TENUTAVALDARNO.IT</a></p>
+        </div>
+      </div>
+      <hr class="footer-divider fade-up delay-1">
+      <div class="row pt-3 pb-4 pb-lg-5 fade-up delay-2">
+        <div class="col-12">
+          <p class="footer-copyright" data-t="footer_copyright">© MMXXVI TENUTA VALDARNO · TUTTI I DIRITTI RISERVATI</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
